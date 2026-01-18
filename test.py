@@ -4,4 +4,6 @@ if age >= 17:
     print('HOY TIGUWANG')
 
 else:
-    print("hatdog kaman")
+    print("animals ay")
+
+    
