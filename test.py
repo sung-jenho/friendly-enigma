@@ -4,4 +4,4 @@ if age >= 17:
     print('HOY TIGUWANG')
 
 else:
-    print("HA")
+    print("hatdog kaman")
