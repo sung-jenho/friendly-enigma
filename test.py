@@ -1,8 +1,7 @@
-i = 0
+age = 2
 
-while i <= 10:
-    print(f"*" * i)
-    i = i +1
+if age >= 17:
+    print('HOY TIGUWANG')
 
-
-print('Done')
+else:
+    print("HA")
